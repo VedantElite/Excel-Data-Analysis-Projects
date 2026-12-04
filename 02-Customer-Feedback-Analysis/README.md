@@ -1,17 +1,20 @@
-#CUSTOMER FEEDBACK ANALYSIS
+# CUSTOMER FEEDBACK ANALYSIS
 *Use Synthetic Data For Practice Purpose*
 
-The project will follow the guidelines, including:
-- Structured data entry and Excel tables.
-- Excel formulas and functions.
-- Data validation and conditional formatting.
-- Customer satisfaction analysis.
-- Charts and an interactive dashboard.
-- Documentation and a user guide.
-- VBA macro instructions for automation.
-The workbook will use a realistic sample customer feedback dataset.
+Raw feedback without structure is just noise.
+I built a Customer Feedback Analysis Dashboard in Excel to turn 200 multi-channel survey responses into a single, decision-ready view.
 
-**PROJECT DATA**
+## The Architecture:
+**Data Integrity :** Enforced strict input standards using structured tables, dropdown validation, and sheet-level protection. No manual errors.
+**Automated Logic:** Formula-driven KPIs (COUNTIFS, AVERAGEIF, IF) that recalculate dynamically as new data is added.
+**Executive View :** Channel-level filtering to isolate performance gaps in seconds.
+
+**What the Data Showed:**
+Overall performance sits at 3.67 / 5.0, with a 63% satisfaction rate and 61.5% recommendation rate.
+Product Quality (3.88) is carrying the brand.
+Delivery (3.47) and Website (3.49) are the bottlenecks dragging down retention.
+
+## PROJECT DATA
 
 **Read Me**
 <img width="1262" height="849" alt="A" src="https://github.com/user-attachments/assets/5e2bd5d6-6475-4f75-98be-b97505749562" />
@@ -24,6 +27,4 @@ The workbook will use a realistic sample customer feedback dataset.
 
 **Dashboard**
 <img width="1257" height="857" alt="d" src="https://github.com/user-attachments/assets/7e46a871-3025-4cfa-b1ee-95d3417d200f" />
-.
-.
-.
+

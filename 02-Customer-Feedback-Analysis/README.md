@@ -14,6 +14,9 @@ Overall performance sits at 3.67 / 5.0, with a 63% satisfaction rate and 61.5% r
 Product Quality (3.88) is carrying the brand.
 Delivery (3.47) and Website (3.49) are the bottlenecks dragging down retention.
 
+## Files Included
+* [Download Customer Feedback Analysis Workbook](Customer_Feedback_Analysis_Project.xlsx) — Complete workbook with Read Me, Feedback Data, Analysis, Dashboard, and VBA Guide tabs.
+
 ## Preview
 
 **Read Me**

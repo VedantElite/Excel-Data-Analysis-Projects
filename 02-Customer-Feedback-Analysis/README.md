@@ -1,5 +1,5 @@
 # CUSTOMER FEEDBACK ANALYSIS
-*Use Synthetic Data For Practice Purpose*
+*It's a 200-row synthetic dataset built to stress-test the formulas and dashboard architecture.*
 
 Raw feedback without structure is just noise.
 I built a Customer Feedback Analysis Dashboard in Excel to turn 200 multi-channel survey responses into a single, decision-ready view.
@@ -14,7 +14,7 @@ Overall performance sits at 3.67 / 5.0, with a 63% satisfaction rate and 61.5% r
 Product Quality (3.88) is carrying the brand.
 Delivery (3.47) and Website (3.49) are the bottlenecks dragging down retention.
 
-## PROJECT DATA
+## Preview
 
 **Read Me**
 <img width="1262" height="849" alt="A" src="https://github.com/user-attachments/assets/5e2bd5d6-6475-4f75-98be-b97505749562" />

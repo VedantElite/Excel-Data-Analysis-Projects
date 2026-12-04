@@ -1,7 +1,7 @@
 # Monthly Habit Tracker & Execution Dashboard
 
-![Habit Tracker Dashboard](<img width="1176" height="718" alt="A211q" src="https://github.com/user-attachments/assets/68042c25-ee42-4363-bd83-9c0f4841e37e" />
-)
+![Habit Tracker Dashboard]
+<img width="1176" height="718" alt="A211q" src="https://github.com/user-attachments/assets/68042c25-ee42-4363-bd83-9c0f4841e37e" />
 
 Discipline is not a feeling. It is a measurable system.
 
@@ -15,5 +15,4 @@ I built this 31-day Excel tracking dashboard to eliminate guesswork and enforce 
 
 ## File Included
 * `Habit Tracker.xlsx` — Complete interactive workbook.
-* 
 Populate the sheet, take the clean screenshot, and push both folders live. Report back once the repository is updated.

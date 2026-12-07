@@ -10,7 +10,6 @@ I built this 31-day Excel tracking dashboard to eliminate guesswork and enforce 
 * **Weekly Performance Control:** Formula-driven weekly ratios (49-task weekly targets, 21-task final week) and live completion percentages that recalculate instantly.
 
 ## File Included
-## File Included
 * [Download Habit Tracker Workbook](Habit%20Tracker.xlsx) — Complete interactive workbook.
 Populate the sheet, take the clean screenshot, and push both folders live. Report back once the repository is updated.
 

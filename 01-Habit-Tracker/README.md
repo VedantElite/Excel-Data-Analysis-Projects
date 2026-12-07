@@ -14,7 +14,7 @@ I built this 31-day Excel tracking dashboard to eliminate guesswork and enforce 
 * [Download Habit Tracker Workbook](Habit%20Tracker.xlsx) — Complete interactive workbook.
 Populate the sheet, take the clean screenshot, and push both folders live. Report back once the repository is updated.
 
-** Preview **
+**Preview**
 <img width="1176" height="718" alt="A211q" src="https://github.com/user-attachments/assets/68042c25-ee42-4363-bd83-9c0f4841e37e" />
 
 
